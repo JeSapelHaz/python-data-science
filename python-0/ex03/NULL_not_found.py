@@ -2,11 +2,14 @@ from typing import Any
 
 
 def NULL_not_found(object: Any) -> int:
-    if object is None: # et pas == 
+    # on compare None avec is, et pas ==
+    if object is None:
         print(f"Nothing: {object} {type(object)}")
-    elif type(object) is float and object != object: # Nan est la seule valeur qui n'est pas égale à elle meme
+    # NaN est la seule valeur qui n'est pas égale à elle-même
+    elif type(object) is float and object != object:
         print(f"Cheese: {object} {type(object)}")
-    elif type(object) is bool and object is False: # bool : False == 0 vaut True 
+    # bool est un sous-type de int : False == 0 vaut True
+    elif type(object) is bool and object is False:
         print(f"Fake: {object} {type(object)}")
     elif type(object) is int and object == 0:
         print(f"Zero: {object} {type(object)}")

@@ -1,5 +1,6 @@
 from typing import Any
 
+
 def all_thing_is_obj(object: Any) -> int:
 
     if isinstance(object, list):
@@ -12,6 +13,6 @@ def all_thing_is_obj(object: Any) -> int:
         print(f"Dict : {type(object)}")
     elif isinstance(object, str):
         print(f"{object} is in the kitchen : {type(object)}")
-    else :
+    else:
         print("Type not found")
     return 42

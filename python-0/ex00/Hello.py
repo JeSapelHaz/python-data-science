@@ -6,7 +6,7 @@ ft_dict = {"Hello": "titi!"}
 ft_list.append("World!")
 ft_tuple = ft_tuple[:1] + ("Belgium!",)
 ft_set.remove("tutu!")
-ft_set.add("Brussels")
+ft_set.add("Brussels!")
 ft_dict["Hello"] = "42Belgium!"
 
 print(ft_list)

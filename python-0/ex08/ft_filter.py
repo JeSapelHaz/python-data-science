@@ -3,22 +3,16 @@ def ft_filter(function, iterable):
 
 Return an iterator yielding those items of iterable for which function(item)
 is true. If function is None, return the items that are true."""
+    if function is None:
+        function = bool
     for item in iterable:
-        if function is None:
-            keep = bool(item)
-        else:
-            keep = bool(function(item))
-        # yield item: gives one item, then waits for the next request
-        if keep:
+        if function(item):
             yield item
 
 
 def main():
-    """Compare ft_filter with the expected results."""
-    even = ft_filter(lambda x: x % 2 == 0, range(10))
-    print(list(even))
-    truthy = ft_filter(None, [0, 1, "", "a", None, [], [0]])
-    print(list(truthy))
+    """Test ft_filter."""
+    print(list(ft_filter(lambda x: x % 2 == 0, range(10))))
 
 
 if __name__ == "__main__":
