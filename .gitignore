@@ -1,2 +1,23 @@
+# Fichiers générés par Python
 __pycache__/
 *.pyc
+
+# Fichiers générés par la construction d'un paquet (python-0/ex09)
+# (le dossier dist/ n'est PAS ignoré : il faut le rendre)
+build/
+*.egg-info/
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Images de test (non demandées dans "Files to turn in")
+*.jpg
+*.jpeg
+*.png
+
+# Fichiers de l'éditeur et du système
+.vscode/
+.idea/
+.DS_Store
+*.csv
