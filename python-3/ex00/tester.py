@@ -2,7 +2,7 @@ from S1E9 import Character, Stark
 
 
 def main():
-    """Teste les classes Character et Stark."""
+    """Test Character and Stark."""
     Ned = Stark("Ned")
     print(Ned.__dict__)
     print(Ned.is_alive)

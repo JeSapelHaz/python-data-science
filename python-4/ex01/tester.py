@@ -4,7 +4,7 @@ from in_out import pow
 
 
 def main():
-    """Teste outer avec square et pow."""
+    """Test outer with square and pow."""
     my_counter = outer(3, square)
     print(my_counter())
     print(my_counter())

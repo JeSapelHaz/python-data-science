@@ -2,7 +2,7 @@ from statistics import ft_statistics
 
 
 def main():
-    """Teste ft_statistics."""
+    """Test ft_statistics."""
     ft_statistics(1, 42, 360, 11, 64, toto="mean", tutu="median",
                   tata="quartile")
     print("-----")

@@ -1,23 +1,20 @@
 def square(x: int | float) -> int | float:
-    """Renvoie x au carre."""
+    """Return x squared."""
     return x * x
 
 
 def pow(x: int | float) -> int | float:
-    """Renvoie x puissance x."""
+    """Return x to the power x."""
     return x ** x
 
 
 def outer(x: int | float, function) -> object:
-    """Renvoie une fonction qui applique 'function' a chaque appel.
-
-    Le resultat est garde en memoire entre les appels.
-    """
+    """Return a function that applies function to the last result."""
     count = x
 
     def inner() -> float:
-        """Applique la fonction sur la derniere valeur et la renvoie."""
-        # nonlocal : on modifie la variable 'count' de outer
+        """Apply function and return the new value."""
+        # nonlocal pour modifier count de outer
         nonlocal count
         count = function(count)
         return count

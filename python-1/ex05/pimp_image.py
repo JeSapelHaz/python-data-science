@@ -24,7 +24,7 @@ def ft_invert(array) -> np.ndarray:
     """Inverts the color of the image received."""
     if not is_image(array):
         return None
-    # each color goes from 0 to 255: the opposite of x is 255 - x
+    # 255 - x = couleur inverse
     result = 255 - array
     show_image(result, "Invert")
     return result
@@ -34,9 +34,9 @@ def ft_red(array) -> np.ndarray:
     """Keeps only the red color of the image received."""
     if not is_image(array):
         return None
-    # copy() so that the original image is not modified
+    # copy sinon ca modifie l image de base
     result = array.copy()
-    # channel 0 = red, 1 = green, 2 = blue
+    # 0 = rouge, 1 = vert, 2 = bleu
     result[:, :, 1] = 0
     result[:, :, 2] = 0
     show_image(result, "Red")
@@ -70,8 +70,8 @@ def ft_grey(array) -> np.ndarray:
     if not is_image(array):
         return None
     result = array.copy()
-    # a pixel is grey when red = green = blue,
-    # so we copy the green channel into the red and blue channels
+    # gris = r g b pareils
+    # je recopie le vert dans les 2 autres
     result[:, :, 0] = result[:, :, 1]
     result[:, :, 2] = result[:, :, 1]
     show_image(result, "Grey")

@@ -2,7 +2,7 @@ from new_student import Student
 
 
 def main():
-    """Teste la dataclass Student."""
+    """Test Student."""
     student = Student(name="Edward", surname="agle")
     print(student)
     try:

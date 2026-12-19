@@ -3,18 +3,18 @@ from callLimit import callLimit
 
 @callLimit(3)
 def f():
-    """Fonction de test f."""
+    """Test function f."""
     print("f()")
 
 
 @callLimit(1)
 def g():
-    """Fonction de test g."""
+    """Test function g."""
     print("g()")
 
 
 def main():
-    """Teste le decorateur callLimit."""
+    """Test callLimit."""
     for i in range(3):
         f()
         g()

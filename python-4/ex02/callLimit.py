@@ -1,12 +1,12 @@
 def callLimit(limit: int):
-    """Decorateur : la fonction ne peut etre appelee que 'limit' fois."""
+    """Decorator: the function can be called limit times."""
     count = 0
 
     def callLimiter(function):
-        """Recoit la fonction a proteger."""
+        """Take the function to limit."""
 
         def limit_function(*args: any, **kwds: any):
-            """Appelle la fonction si la limite n'est pas atteinte."""
+            """Call the function if the limit is not reached."""
             nonlocal count
             if count < limit:
                 count = count + 1

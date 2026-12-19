@@ -2,24 +2,24 @@ from S1E7 import Baratheon, Lannister
 
 
 class King(Baratheon, Lannister):
-    """Un roi : enfant de Baratheon ET de Lannister."""
+    """A king, child of Baratheon and Lannister."""
 
     def __init__(self, first_name, is_alive=True):
-        """Constructeur : Baratheon est le premier parent, il gagne."""
+        """Init a King (Baratheon is the first parent)."""
         super().__init__(first_name, is_alive)
 
     def set_eyes(self, eyes):
-        """Change la couleur des yeux."""
+        """Set the eyes color."""
         self.eyes = eyes
 
     def get_eyes(self):
-        """Renvoie la couleur des yeux."""
+        """Get the eyes color."""
         return self.eyes
 
     def set_hairs(self, hairs):
-        """Change la couleur des cheveux."""
+        """Set the hairs color."""
         self.hairs = hairs
 
     def get_hairs(self):
-        """Renvoie la couleur des cheveux."""
+        """Get the hairs color."""
         return self.hairs

@@ -2,7 +2,7 @@ from ft_calculator import calculator
 
 
 def main():
-    """Teste les methodes statiques de calculator."""
+    """Test the static methods of calculator."""
     a = [5, 10, 2]
     b = [2, 4, 3]
     calculator.dotproduct(a, b)

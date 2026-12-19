@@ -2,7 +2,7 @@ from DiamondTrap import King
 
 
 def main():
-    """Teste la classe King."""
+    """Test King."""
     Joffrey = King("Joffrey")
     print(Joffrey.__dict__)
     Joffrey.set_eyes("blue")

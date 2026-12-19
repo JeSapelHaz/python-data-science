@@ -6,7 +6,7 @@ from load_image import ft_load
 def cut_square(image):
     """Return a 400x400 square of the image (the face of the animal),
     keeping only one color channel (so the image becomes grey)."""
-    # image[rows, columns, channels]
+    # [lignes, colonnes, couleur]
     return image[100:500, 450:850, 0:1]
 
 
@@ -16,12 +16,12 @@ def transpose(square):
     nb_rows = len(square)
     nb_columns = len(square[0])
 
-    # create an empty result with the sizes swapped
+    # colonne -> ligne
     result = []
     for column in range(nb_columns):
         new_row = []
         for row in range(nb_rows):
-            # square[row][column] is [value], we keep only the value
+            # [0] pour avoir juste la valeur
             new_row.append(square[row][column][0])
         result.append(new_row)
     return result
@@ -38,7 +38,7 @@ def main():
         print(f"The shape of image is: {square.shape}")
         print(square)
 
-        # np.array() only converts our list to an array to print it nicely
+        # np.array juste pour shape + affichage
         rotated = np.array(transpose(square))
         print(f"New shape after Transpose: {rotated.shape}")
         print(rotated)

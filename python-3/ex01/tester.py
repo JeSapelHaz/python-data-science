@@ -2,7 +2,7 @@ from S1E7 import Baratheon, Lannister
 
 
 def main():
-    """Teste les classes Baratheon et Lannister."""
+    """Test Baratheon and Lannister."""
     Robert = Baratheon("Robert")
     print(Robert.__dict__)
     print(Robert.__str__)

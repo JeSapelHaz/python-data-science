@@ -1,5 +1,5 @@
 def get_mean(numbers):
-    """Moyenne : somme des nombres divisee par leur nombre."""
+    """Return the mean."""
     total = 0
     for n in numbers:
         total = total + n
@@ -7,7 +7,7 @@ def get_mean(numbers):
 
 
 def get_median(numbers):
-    """Mediane : la valeur du milieu de la liste triee."""
+    """Return the median (middle of the sorted list)."""
     data = sorted(numbers)
     size = len(data)
     middle = size // 2
@@ -17,7 +17,7 @@ def get_median(numbers):
 
 
 def get_quartile(numbers):
-    """Quartiles : valeurs a 25% et 75% de la liste triee."""
+    """Return the quartiles (25% and 75%)."""
     data = sorted(numbers)
     size = len(data)
     q1 = data[size // 4]
@@ -26,7 +26,7 @@ def get_quartile(numbers):
 
 
 def get_var(numbers):
-    """Variance : moyenne des carres des ecarts a la moyenne."""
+    """Return the variance."""
     mean = get_mean(numbers)
     total = 0
     for n in numbers:
@@ -35,18 +35,18 @@ def get_var(numbers):
 
 
 def get_std(numbers):
-    """Ecart-type : racine carree de la variance."""
+    """Return the standard deviation."""
     return get_var(numbers) ** 0.5
 
 
 def ft_statistics(*args: any, **kwargs: any) -> None:
-    """Calcule les statistiques demandees dans kwargs sur les args."""
+    """Print the statistics asked in kwargs."""
     numbers = list(args)
 
     for key in kwargs:
         action = kwargs[key]
 
-        # sans nombres, on ne peut rien calculer
+        # pas de nombres -> ERROR
         if len(numbers) == 0:
             print("ERROR")
         elif action == "mean":

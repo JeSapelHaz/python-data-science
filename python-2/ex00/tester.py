@@ -2,9 +2,9 @@ from load_csv import load
 
 
 def main():
-    """Teste la fonction load."""
+    """Test load."""
     print(load("life_expectancy_years.csv"))
-    print(load("nexiste_pas.csv"))
+    print(load("not_found.csv"))
     print(load("tester.py"))
 
 

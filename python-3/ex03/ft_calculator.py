@@ -1,12 +1,12 @@
 class calculator:
-    """Calculatrice qui fait des operations entre un vecteur et un nombre."""
+    """Calculator between a vector and a number."""
 
     def __init__(self, vector):
-        """Constructeur : garde le vecteur (une liste de nombres)."""
+        """Init with a vector (a list of numbers)."""
         self.vector = vector
 
     def __add__(self, object) -> None:
-        """Ajoute le nombre a chaque element puis affiche le resultat."""
+        """Add the number to each element and print."""
         result = []
         for value in self.vector:
             result.append(float(value + object))
@@ -14,7 +14,7 @@ class calculator:
         print(self.vector)
 
     def __mul__(self, object) -> None:
-        """Multiplie chaque element par le nombre puis affiche."""
+        """Multiply each element by the number and print."""
         result = []
         for value in self.vector:
             result.append(float(value * object))
@@ -22,7 +22,7 @@ class calculator:
         print(self.vector)
 
     def __sub__(self, object) -> None:
-        """Soustrait le nombre a chaque element puis affiche."""
+        """Subtract the number from each element and print."""
         result = []
         for value in self.vector:
             result.append(float(value - object))
@@ -30,7 +30,7 @@ class calculator:
         print(self.vector)
 
     def __truediv__(self, object) -> None:
-        """Divise chaque element par le nombre puis affiche."""
+        """Divide each element by the number and print."""
         if object == 0:
             print("Error: division by zero")
             return

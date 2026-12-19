@@ -5,22 +5,22 @@ class Baratheon(Character):
     """Representing the Baratheon family."""
 
     def __init__(self, first_name, is_alive=True):
-        """Constructeur : un Baratheon a les yeux bruns et cheveux noirs."""
+        """Init a Baratheon: brown eyes, dark hairs."""
         super().__init__(first_name, is_alive)
         self.family_name = "Baratheon"
         self.eyes = "brown"
         self.hairs = "dark"
 
     def die(self):
-        """Le personnage meurt."""
+        """Make the character die."""
         self.is_alive = False
 
     def __str__(self):
-        """Texte affiche par print(objet)."""
+        """Return the text for print."""
         return f"Vector: {(self.family_name, self.eyes, self.hairs)}"
 
     def __repr__(self):
-        """Texte affiche quand on montre l'objet (ex: dans une liste)."""
+        """Return the text that represents the object."""
         return f"Vector: {(self.family_name, self.eyes, self.hairs)}"
 
 
@@ -28,25 +28,25 @@ class Lannister(Character):
     """Representing the Lannister family."""
 
     def __init__(self, first_name, is_alive=True):
-        """Constructeur : un Lannister a les yeux bleus et cheveux clairs."""
+        """Init a Lannister: blue eyes, light hairs."""
         super().__init__(first_name, is_alive)
         self.family_name = "Lannister"
         self.eyes = "blue"
         self.hairs = "light"
 
     def die(self):
-        """Le personnage meurt."""
+        """Make the character die."""
         self.is_alive = False
 
     def __str__(self):
-        """Texte affiche par print(objet)."""
+        """Return the text for print."""
         return f"Vector: {(self.family_name, self.eyes, self.hairs)}"
 
     def __repr__(self):
-        """Texte affiche quand on montre l'objet (ex: dans une liste)."""
+        """Return the text that represents the object."""
         return f"Vector: {(self.family_name, self.eyes, self.hairs)}"
 
     @classmethod
     def create_lannister(cls, first_name, is_alive=True):
-        """Cree et renvoie un nouveau Lannister (sans ecrire Lannister())."""
+        """Create and return a new Lannister."""
         return cls(first_name, is_alive)

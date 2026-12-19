@@ -2,26 +2,26 @@ from abc import ABC, abstractmethod
 
 
 class Character(ABC):
-    """Classe abstraite qui represente un personnage."""
+    """Abstract class for a character."""
 
     def __init__(self, first_name, is_alive=True):
-        """Constructeur : prend un prenom et un etat (vivant ou non)."""
+        """Init with a first name and if alive."""
         self.first_name = first_name
         self.is_alive = is_alive
 
     @abstractmethod
     def die(self):
-        """Methode abstraite : chaque enfant doit l'ecrire."""
+        """Abstract method, the children must write it."""
         pass
 
 
 class Stark(Character):
-    """Classe qui represente un membre de la famille Stark."""
+    """Representing the Stark family."""
 
     def __init__(self, first_name, is_alive=True):
-        """Constructeur de Stark : appelle celui de Character."""
+        """Init a Stark with the Character init."""
         super().__init__(first_name, is_alive)
 
     def die(self):
-        """Le personnage meurt."""
+        """Make the character die."""
         self.is_alive = False
